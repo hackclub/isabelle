@@ -106,7 +106,9 @@ class Environment:
             "U06QST7V0J2",  # Eesha
             "U097UCZE2BB",  # Aishaani
             "U072PTA5BNG",  # Victorio
-            "U09Q8MLTE58"   # EPS
+            "U09Q8MLTE58",  # EPS
+            "U08R4Q9H8EB",  # Tanuki
+            "U09AYT4B1JB"   # Wally
         ]
 
         self.event_tags = [
