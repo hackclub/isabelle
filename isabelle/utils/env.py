@@ -108,7 +108,8 @@ class Environment:
             "U072PTA5BNG",  # Victorio
             "U09Q8MLTE58",  # EPS
             "U08R4Q9H8EB",  # Tanuki
-            "U09AYT4B1JB"   # Wally
+            "U09AYT4B1JB",  # Wally
+            "U0829HRSQ76"   # PianoMan0
         ]
 
         self.event_tags = [
